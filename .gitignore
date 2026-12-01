@@ -19,3 +19,4 @@ ebook/
 # ---- 系统文件 ----
 .DS_Store
 Thumbs.db
+www/wwwroot/GameApp2/*.tar
